@@ -1,0 +1,22 @@
+type: custom:hk-ha-mtr-card
+title: 港鐵下一班車
+session_key: auto
+update_interval: 30
+session_minutes: 15
+max_trains: 4
+queries:
+  - id: home
+    name: 返屋企
+    line: TKL
+    station: TKO
+    direction: UP
+  - id: office
+    name: 去公司
+    line: TKL
+    station: TKO
+    direction: DOWN
+  - id: shatin
+    name: 沙田兩邊方向
+    line: EAL
+    station: SHT
+    direction: BOTH

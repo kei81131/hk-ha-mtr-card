@@ -1,0 +1,7 @@
+{
+  "name": "HK HA MTR Card",
+  "content_in_root": true,
+  "filename": "hk-ha-mtr-card.js",
+  "country": "HK",
+  "homeassistant": "2024.4.0"
+}
